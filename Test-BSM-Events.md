@@ -4,7 +4,7 @@
 A series of BSMs
 
 ### Test Script
-BSM_script.csv
+[Script-BSMs.csv](files/IntegrationTestScripts/Script-BSMs.csv)
 
 ## Output Kafka Topic
 topic.CMBsmEvents
