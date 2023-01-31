@@ -3,7 +3,7 @@
 # 1. Should produce Alignment Event
 
 ## Inputs
-One MAP and sevearl SPATs from the same RSU IP with different intersection ID and road regulator IDs.
+One MAP and several SPATs from the same RSU IP with different intersection ID and road regulator IDs.
 
 ## Test Data Files
 [Script-SPAT-MAP-unaligned.csv](IntegrationTestScripts/Script-SPAT-MAP-unaligned.csv)
@@ -16,7 +16,7 @@ Several alignment events.
 
 ## Actual Output
 Several events like
-```json
+```
 Topic: topic.CmIntersectionReferenceAlignmentEvents
 Key: {"rsuId":"10.11.81.12","intersectionId":99999}
 Offset: 145
@@ -51,7 +51,7 @@ No events.
 
 ## Actual Output
 Several events like:
-```json
+```
 Topic: topic.CmIntersectionReferenceAlignmentEvents
 Key: {"rsuId":"10.11.81.12","intersectionId":12109}
 Offset: 128
