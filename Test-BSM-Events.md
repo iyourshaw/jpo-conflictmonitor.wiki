@@ -6,6 +6,9 @@ A series of BSMs
 ### Test Script
 [Script-BSMs.csv](IntegrationTestScripts/Script-BSMs.csv)
 
+[[/images/IntegrationTestScripts/BSMs.png|BSM path]]
+
+
 ## Output Kafka Topic
 topic.CMBsmEvents
 
