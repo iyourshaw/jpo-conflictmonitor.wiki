@@ -1,2 +1,3 @@
-# [BSM Events](https://github.com/usdot-jpo-ode/jpo-conflictmonitor/wiki/Test:-BSM-Events)
+# [BSM Events](/Test-BSM-Events.md)
+# [Bsm Json Repartition](/Test-Bsm-Json-Repartion.md)
 
