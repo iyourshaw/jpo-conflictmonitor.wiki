@@ -11,6 +11,8 @@
 
 ### Test Data Files
 * SPAT_ProtectedMovementAllowed.json
+
+## Output Topic
   
 ## Expected Output
 A Signal State Conflict Event
