@@ -4,9 +4,9 @@
 
 ## Inputs
 At the same intersection:
-MAPs - every 1000 ms
-SPATs - every 100 ms
-BSMs - every 100 ms travelling straight through intersection on a connected path
+* MAPs - every 1000 ms
+* SPATs - every 100 ms
+* BSMs - every 100 ms travelling straight through intersection on a connected path
 
 ## Test Script
 [Script: ConnectionOfTravel-connected.csv](IntegrationTestScripts/ConnectionOfTravel-connected.csv)
@@ -30,9 +30,9 @@ Expected event
 # 2. Unconnected Path
 
 ## Inputs
-MAPs every 1000 ms
-SPATs every 100 ms
-BSMs, 100 ms, entering the intersection on a ingress lane then making a u-turn and exiting onto an unconnected egress lane. 
+* MAPs every 1000 ms
+* SPATs every 100 ms
+* BSMs, 100 ms, entering the intersection on a ingress lane then making a u-turn and exiting onto an unconnected egress lane. 
 
 ## Test Script
 [Script: ConnectionOfTravel-u-turn.csv](IntegrationTestScripts/ConnectionOfTravel-u-turn.csv)
