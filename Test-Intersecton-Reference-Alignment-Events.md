@@ -1,6 +1,6 @@
 # Intersection Reference Alignment Event
 
-# 1. Should produce Alignment Event
+# 2. Should produce Alignment Event
 
 ## Inputs
 One MAP and several SPATs from the same RSU IP with different intersection ID and road regulator IDs.
