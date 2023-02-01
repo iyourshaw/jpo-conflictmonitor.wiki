@@ -4,25 +4,31 @@
 
 ## Inputs
 	
-* MAP
-* A SPAT with protected conflict.
+* A SPAT with protected conflict sent every 100 ms.
   * ProtectedMovementAllowed [2,6]
   * StopAndRemain [4]
+* A MAP at the same intersection sent every 1000 ms.
 
-### Test Data Files
-* SPAT_ProtectedMovementAllowed.json
+## Test Script
+[Script-SignalStateConflict-Protected.csv](IntegrationTestScripts/Script-SignalStateConflict-Protected.csv)
 
 ## Output Topic
   
 ## Expected Output
-A Signal State Conflict Event
+Several State Conflict Events
 
 ## Actual Output
-```json
+Several events like
+```
+Topic: topic.CmSignalStateConflictEvents
+Key: {"rsuId":"10.11.81.12","intersectionId":12109}
+Offset: 1006
+Timestamp: 1675210810518
+Value: 
 {
-	"eventGeneratedAt": 1674853451519,
+	"eventGeneratedAt": 1675210810990,
 	"eventType": "SignalStateConflict",
-	"timestamp": 1674853449174,
+	"timestamp": 1675210810502,
 	"roadRegulatorID": -1,
 	"intersectionID": 12109,
 	"conflictType": "PROTECTED_MOVEMENT_ALLOWED",
@@ -33,7 +39,6 @@ A Signal State Conflict Event
 }
 
 ```
-
 
 
 ## Comments
@@ -47,15 +52,29 @@ A Signal State Conflict Event
 * A SPAT with conflicting permissive movements.
   * PermissiveMovementAllowed [2,4,6]
 
-### Test Data Files
-SPAT_PermissiveMovementAllowed_AllDirections.json
+## Test Script
+[Script-SignalStateConflict-Permissive.csv](IntegrationTestScripts/Script-SignalStateConflict-Permissive.csv)
 
 ## Expected Output
-A Signal State Conflict Event
+Signal State Conflict Events for each SPAT sent
 
 ## Actual Output
-No Event
+No Events
 
 
 ## Comments
 Negative result
+
+# 3. No Conflict
+
+## Inputs
+
+## Test Script
+
+## Expected Output
+
+## Actual Output
+
+## Comments
+Pass
+
