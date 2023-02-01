@@ -1,0 +1,94 @@
+# Test for Connection of Travel Events
+
+# 1. Connected Path
+
+## Inputs
+At the same intersection:
+MAPs - every 1000 ms
+SPATs - every 100 ms
+BSMs - every 100 ms travelling straight through intersection on a connected path
+
+## Test Script
+[Script: ConnectionOfTravel-connected.csv](IntegrationTestScripts/ConnectionOfTravel-connected.csv)
+
+[BSM Data: Connected](BSMData/BSM_Connected.jsonl)
+
+[[/images/IntegrationTestScripts/ConnectionOfTravel-connected.png|Connected path through intersection]]
+
+## Output Topic
+topic.CmConnectionOfTravelEvent
+
+## Expected Output
+One Connection of Travel Event
+
+## Actual Output
+No event (althought a BmBsmEvent is produced)
+
+## Comments
+Expected event
+
+# 2. Unconnected Path
+
+## Inputs
+MAPs every 1000 ms
+SPATs every 100 ms
+BSMs, 100 ms, entering the intersection on a ingress lane then making a u-turn and exiting onto an unconnected egress lane. 
+
+## Test Script
+[Script: ConnectionOfTravel-u-turn.csv](IntegrationTestScripts/ConnectionOfTravel-u-turn.csv)
+
+[BSM Data: U-Turn](BSMData/BSM_UTurn.jsonl)
+
+[[/images/IntegrationTestScripts/ConnectionOfTravel-UTurn.png|U-turn path]]
+
+## Expected Output
+One Connection of Travel Event
+
+## Actual Output
+
+This test worked intermittently.  The first time run it produced no event (but did produce a BSM event).  The second run produced 2 Connection of Travel Events with the same kafka timesamp as the second BSM event:
+
+```
+Topic: topic.CmConnectionOfTravelEvent
+Key: 12109_3_5
+Offset: 0
+Timestamp: 1675230269112
+Value: {
+    "eventGeneratedAt":1675230269234,
+    "eventType":"ConnectionOfTravel",
+    "timestamp":0,
+    "roadRegulatorId":-1,
+    "intersectionId":12109,
+    "ingressLaneId":3,
+    "egressLaneId":5,
+    "connectionId":-1
+}
+% Reached end of topic topic.CmConnectionOfTravelEvent [0] at offset 1
+
+Topic: topic.CmConnectionOfTravelEvent
+Key: 12109_3_5
+Offset: 1
+Timestamp: 1675230269112
+Value: {
+    "eventGeneratedAt":1675230312485,
+    "eventType":"ConnectionOfTravel",
+    "timestamp":0,
+    "roadRegulatorId":-1,
+    "intersectionId":12109,
+    "ingressLaneId":3,
+    "egressLaneId":5,
+    "connectionId":-1
+}
+% Reached end of topic topic.CmConnectionOfTravelEvent [0] at offset 2
+```
+Third and fourth runs produced BSM Events, but no connection of travel events.
+
+## Comment
+Intermittent result
+
+
+
+
+
+
+

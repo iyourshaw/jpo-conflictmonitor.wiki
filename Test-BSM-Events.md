@@ -3,7 +3,7 @@
 ## Inputs
 A series of BSMs
 
-### Test Script
+## Test Script
 [Script-BSMs.csv](IntegrationTestScripts/Script-BSMs.csv)
 
 [[/images/IntegrationTestScripts/BSMs.png|BSM path]]

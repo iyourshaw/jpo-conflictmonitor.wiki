@@ -1,0 +1,1 @@
+# Test for SPAT Time Change Details Events
