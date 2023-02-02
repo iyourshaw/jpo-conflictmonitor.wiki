@@ -22,10 +22,28 @@ topic.CmConnectionOfTravelEvent
 One Connection of Travel Event
 
 ## Actual Output
-No event (althought a BmBsmEvent is produced)
+Intermittent result.
+```
+Topic: topic.CmConnectionOfTravelEvent
+Key: 12109_2_14
+Offset: 4
+Timestamp: 1675374284704
+Value: 
+{
+    "eventGeneratedAt":1675374284796,
+    "eventType":"ConnectionOfTravel",
+    "timestamp":0,
+    "roadRegulatorId":-1,
+    "intersectionId":12109,
+    "ingressLaneId":2,
+    "egressLaneId":14,
+    "connectionId":1
+}
+```
 
 ## Comments
-Expected event
+- Connection ID does not match signal group ID (should be 2)
+- Intermittently produces no event.
 
 # 2. Unconnected Path
 

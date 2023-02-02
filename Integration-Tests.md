@@ -36,6 +36,8 @@ View the kcat output to check that the output event was produced.
 # [[Test BSM Events]]
 # [[Test Connection of Travel Event]]
 # [[Test-Intersecton-Reference-Alignment-Events]]
+# [[Test Lane Direction of Travel Event]]
 # [[Test Signal Group Alignment Events]]
 # [[Test Signal State Conflict Events]]
+# [[Test Signal State Events]]
 # [[Test Signal Stop Events]]
