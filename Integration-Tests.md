@@ -1,19 +1,21 @@
 # How to Run Test Scripts
 _Prerequesites_:
+
 A test machine with:
 * Java 11
+* Docker
 * [Kafkacat/kcat](https://github.com/edenhill/kcat)
 
 Clone this wiki repository to the test machine.
 
 Run the following applications in Docker:
-* jpo-ode
-* jpo-geojsonconverter
-* jpo-conflictmonitor
+* [ODE](https://github.com/usdot-jpo-ode/jpo-ode)
+* [ODE GeoJSON Converter](https://github.com/usdot-jpo-ode/jpo-geojsonconverter)
+* [Conflict Monitor](https://github.com/usdot-jpo-ode/jpo-conflictmonitor)
 
 Kafa must be mapped to localhost:9092.
 
-Follow the output topic, and optionally the input (OdeJson___) topics, for the test being run.  For example for the "BSM Events" test, the following command follow the input and output topics:
+Follow the output topic, and optionally the input (OdeJson___) topics, for the test being run.  For example for the "BSM Events" test, the following command follows the input and output topics:
 
 ```
 $ kafkacat -b localhost:9092 -G group topic.OdeBsmJson topic.CMBsmEvents -f '\nTopic: %t\nKey: %k\nOffset: %o\nTimestamp: %T\nValue: %s\n'
