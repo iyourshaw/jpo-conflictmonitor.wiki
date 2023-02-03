@@ -1,20 +1,57 @@
 # Test for MAP Broadcast Rate Events
 
 ## Output Topic
-
-# 1. Correct Rate
+topic.CmMapBroadcastRateEvents
 
 ## Inputs
+A series MAPs send at interval varying between starting at 500 ms and increasing to 1500 ms.
 
 ### Test Data Files
 
 ## Expected Output
+Sever events with both low and high numbers of messages.
 
 ## Actual Output
+10 events similar to:
+```
+Topic: topic.CmMapBroadcastRateEvents
+Key: {"rsuId":"10.11.81.12","intersectionId":12109}
+Offset: 47
+Timestamp: 1675467184847
+Value: 
+{
+	"eventGeneratedAt": 1675467186034,
+	"eventType": "MapBroadcastRateEvent",
+	"topicName": "topic.ProcessedMap",
+	"sourceDeviceId": "10.11.81.12",
+	"intersectionId": 12109,
+	"timePeriod": {
+		"beginTimestamp": 1675467175000,
+		"endTimestamp": 1675467185000
+	},
+	"numberOfMessages": 13
+}
+
+Topic: topic.CmMapBroadcastRateEvents
+Key: {"rsuId":"10.11.81.12","intersectionId":12109}
+Offset: 48
+Timestamp: 1675467194429
+Value: 
+{
+	"eventGeneratedAt": 1675467196135,
+	"eventType": "MapBroadcastRateEvent",
+	"topicName": "topic.ProcessedMap",
+	"sourceDeviceId": "10.11.81.12",
+	"intersectionId": 12109,
+	"timePeriod": {
+		"beginTimestamp": 1675467185000,
+		"endTimestamp": 1675467195000
+	},
+	"numberOfMessages": 8
+}
+```
 
 ## Comments
 
-# 2. Fast Rate
 
-# 3. Slow Rate
 

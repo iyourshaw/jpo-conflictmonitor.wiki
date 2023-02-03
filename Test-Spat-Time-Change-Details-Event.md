@@ -49,5 +49,5 @@ All the events are for signal group 4 with "firstTimeMarkType" and "secondTimeMa
 - There should be some events for signal groups 2 and 6.
 - There should be events for both types of time mark (min and max)
 - Make "firstTimeMarkType" and "secondTimeMarkType" human readable instead of numeric.
-- Should include the name of the event state, eg "PROTECTED_CLEARENCE"
+- Should include the name of the event state, eg "PROTECTED_CLEARANCE"
 - Consider including the original Spat time marks in addition to the epoch timetamps.
