@@ -21,7 +21,8 @@ topic.CmSignalStopEvents
 One Signal Stop Event including the signal state 'Stop And Remain', within 30 seconds
 
 ## Actual Output
-No Signal Stop Events (although a message on CmBsmEvents is produced)
+No Signal Stop Events, although a message on CmBsmEvents is produced.
 
 ## Comments
-Event expected
+- Event expected
+- This script sometimes produces 2 "Lane Direction of Travel" events. Only one of those exptected.

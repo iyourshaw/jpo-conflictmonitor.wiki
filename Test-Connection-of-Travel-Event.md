@@ -102,7 +102,55 @@ Value: {
 Third and fourth runs produced BSM Events, but no connection of travel events.
 
 ## Comment
-Intermittent result
+- Intermittent result
+- This script causes the following exceptions, which shuts downt the intersectionEvent:
+```
+org.apache.kafka.streams.errors.StreamsException: Exception caught in process. taskId=0_0, processor=KSTREAM-SOURCE-0000000000, topic=topic.CMBsmEvents, partition=0, offset=0, stacktrace=java.lang.NullPointerException
+        at us.dot.its.jpo.conflictmonitor.monitor.analytics.SignalStateVehicleCrossesAnalytics.getSignalStateEvent(SignalStateVehicleCrossesAnalytics.java:74)
+        at us.dot.its.jpo.conflictmonitor.monitor.topologies.IntersectionEventTopology.lambda$build$3(IntersectionEventTopology.java:291)
+        at org.apache.kafka.streams.kstream.internals.KStreamFlatMap$KStreamFlatMapProcessor.process(KStreamFlatMap.java:45)
+        at org.apache.kafka.streams.processor.internals.ProcessorNode.process(ProcessorNode.java:146)
+        at org.apache.kafka.streams.processor.internals.ProcessorContextImpl.forwardInternal(ProcessorContextImpl.java:253)
+        at org.apache.kafka.streams.processor.internals.ProcessorContextImpl.forward(ProcessorContextImpl.java:232)
+        at org.apache.kafka.streams.processor.internals.ProcessorContextImpl.forward(ProcessorContextImpl.java:191)
+        at org.apache.kafka.streams.kstream.internals.KStreamFlatMap$KStreamFlatMapProcessor.process(KStreamFlatMap.java:48)
+        at org.apache.kafka.streams.processor.internals.ProcessorNode.process(ProcessorNode.java:146)
+        at org.apache.kafka.streams.processor.internals.ProcessorContextImpl.forwardInternal(ProcessorContextImpl.java:253)
+        at org.apache.kafka.streams.processor.internals.ProcessorContextImpl.forward(ProcessorContextImpl.java:232)
+        at org.apache.kafka.streams.processor.internals.ProcessorContextImpl.forward(ProcessorContextImpl.java:191)
+        at org.apache.kafka.streams.processor.internals.SourceNode.process(SourceNode.java:84)
+        at org.apache.kafka.streams.processor.internals.StreamTask.lambda$process$1(StreamTask.java:731)
+        at org.apache.kafka.streams.processor.internals.metrics.StreamsMetricsImpl.maybeMeasureLatency(StreamsMetricsImpl.java:809)
+        at org.apache.kafka.streams.processor.internals.StreamTask.process(StreamTask.java:731)
+        at org.apache.kafka.streams.processor.internals.TaskManager.process(TaskManager.java:1296)
+        at org.apache.kafka.streams.processor.internals.StreamThread.runOnce(StreamThread.java:784)
+        at org.apache.kafka.streams.processor.internals.StreamThread.runLoop(StreamThread.java:604)
+        at org.apache.kafka.streams.processor.internals.StreamThread.run(StreamThread.java:576)
+
+        at org.apache.kafka.streams.processor.internals.StreamTask.process(StreamTask.java:758)
+        at org.apache.kafka.streams.processor.internals.TaskManager.process(TaskManager.java:1296)
+        at org.apache.kafka.streams.processor.internals.StreamThread.runOnce(StreamThread.java:784)
+        at org.apache.kafka.streams.processor.internals.StreamThread.runLoop(StreamThread.java:604)
+        at org.apache.kafka.streams.processor.internals.StreamThread.run(StreamThread.java:576)
+Caused by: java.lang.NullPointerException: null
+        at us.dot.its.jpo.conflictmonitor.monitor.analytics.SignalStateVehicleCrossesAnalytics.getSignalStateEvent(SignalStateVehicleCrossesAnalytics.java:74)
+        at us.dot.its.jpo.conflictmonitor.monitor.topologies.IntersectionEventTopology.lambda$build$3(IntersectionEventTopology.java:291)
+        at org.apache.kafka.streams.kstream.internals.KStreamFlatMap$KStreamFlatMapProcessor.process(KStreamFlatMap.java:45)
+        at org.apache.kafka.streams.processor.internals.ProcessorNode.process(ProcessorNode.java:146)
+        at org.apache.kafka.streams.processor.internals.ProcessorContextImpl.forwardInternal(ProcessorContextImpl.java:253)
+        at org.apache.kafka.streams.processor.internals.ProcessorContextImpl.forward(ProcessorContextImpl.java:232)
+        at org.apache.kafka.streams.processor.internals.ProcessorContextImpl.forward(ProcessorContextImpl.java:191)
+        at org.apache.kafka.streams.kstream.internals.KStreamFlatMap$KStreamFlatMapProcessor.process(KStreamFlatMap.java:48)
+        at org.apache.kafka.streams.processor.internals.ProcessorNode.process(ProcessorNode.java:146)
+        at org.apache.kafka.streams.processor.internals.ProcessorContextImpl.forwardInternal(ProcessorContextImpl.java:253)
+        at org.apache.kafka.streams.processor.internals.ProcessorContextImpl.forward(ProcessorContextImpl.java:232)
+        at org.apache.kafka.streams.processor.internals.ProcessorContextImpl.forward(ProcessorContextImpl.java:191)
+        at org.apache.kafka.streams.processor.internals.SourceNode.process(SourceNode.java:84)
+        at org.apache.kafka.streams.processor.internals.StreamTask.lambda$process$1(StreamTask.java:731)
+        at org.apache.kafka.streams.processor.internals.metrics.StreamsMetricsImpl.maybeMeasureLatency(StreamsMetricsImpl.java:809)
+        at org.apache.kafka.streams.processor.internals.StreamTask.process(StreamTask.java:731)
+        ... 4 common frames omitted
+```
 
 
 

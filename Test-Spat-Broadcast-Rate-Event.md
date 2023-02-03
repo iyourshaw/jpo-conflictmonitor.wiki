@@ -1,4 +1,4 @@
-# [Title]
+# Test for SPAT Broadcast Rate Events
 
 ## Inputs
 

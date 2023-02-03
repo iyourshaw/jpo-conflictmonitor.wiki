@@ -1,4 +1,4 @@
-# [Title]
+# Test for MAP Broadcast Rate Events
 
 ## Inputs
 

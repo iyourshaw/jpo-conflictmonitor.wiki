@@ -1,4 +1,4 @@
-# [Title]
+# Test for SPAT Minimum Data Events
 
 ## Inputs
 
