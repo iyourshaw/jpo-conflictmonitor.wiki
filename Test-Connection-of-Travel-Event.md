@@ -103,7 +103,7 @@ Third and fourth runs produced BSM Events, but no connection of travel events.
 
 ## Comment
 - Intermittent result
-- This script causes the following exceptions, which shuts downt the intersectionEvent:
+- This script causes the following exception which shuts downt the intersectionEvent topology:
 ```
 org.apache.kafka.streams.errors.StreamsException: Exception caught in process. taskId=0_0, processor=KSTREAM-SOURCE-0000000000, topic=topic.CMBsmEvents, partition=0, offset=0, stacktrace=java.lang.NullPointerException
         at us.dot.its.jpo.conflictmonitor.monitor.analytics.SignalStateVehicleCrossesAnalytics.getSignalStateEvent(SignalStateVehicleCrossesAnalytics.java:74)

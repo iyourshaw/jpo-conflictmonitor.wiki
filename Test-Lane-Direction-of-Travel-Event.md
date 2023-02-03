@@ -14,7 +14,7 @@ topic.CmLaneDirectionOfTravelEvent
 ## Test Script
 [Script: ConnectionOfTravel-connected.csv](IntegrationTestScripts/ConnectionOfTravel-connected.csv)
 
-[BSM Data:](BSMData/BSM_Connected.jsonl)
+[BSM Data: BSM_Connected.jsonl](BSMData/BSM_Connected.jsonl)
 
 [[images/IntegrationTestScripts/ConnectionOfTravel-connected.png|BSM Path]]
 
@@ -50,8 +50,9 @@ Value:
 
 ## Comments
 - No event is produced for the egress lane.
-- What is "laneSegmentNumber"?
-- The event could be made to be geojson for easy display by consumers
+- Specify units in name of "medianDistanceFromCenterline" property.
+- The event could be made to be geojson for easy display by consumers.
+- Consider aggregating these segment events from the same lane to avoid producing multiple events.
 - This topology sometimes crashes with a "concurrent modification" exception after which no events are produced.  Example:
 ```
   org.apache.kafka.streams.errors.StreamsException: Exception caught in process. taskId=0_0, processor=KSTREAM-SOURCE-0000000000, topic=topic.CmLaneDirectionOfTravelEvent, partition=0, offset=7, stacktrace=java.util.ConcurrentModificationException

@@ -1,8 +1,11 @@
 # Test for SPAT Minimum Data Events
 
+## Output Topic
+
 ## Inputs
 
-### Test Data Files
+## Script File
+
 
 ## Output Topic
 
