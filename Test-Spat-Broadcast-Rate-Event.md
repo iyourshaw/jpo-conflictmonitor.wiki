@@ -6,6 +6,7 @@
 A series of SPATs sent with an interval varying between 50 to 150 ms.
 
 ## Output Topic
+topic.CmSpatBroadcastRateEvents
 
 ## Expected Output
 Several events with both high and low number of messages

@@ -1,15 +1,19 @@
 # Test for MAP Broadcast Rate Events
 
+
+
+## Inputs
+A series MAPs sent at with an interval varying between 500 ms and increasing to 1500 ms.
+
 ## Output Topic
 topic.CmMapBroadcastRateEvents
 
-## Inputs
-A series MAPs send at interval varying between starting at 500 ms and increasing to 1500 ms.
+## Test Script
 
-### Test Data Files
+[Script: MAP_Validation.csv](IntegrationTestScripts/MAP_Validation.csv)
 
 ## Expected Output
-Sever events with both low and high numbers of messages.
+Several events with both low and high numbers of messages.
 
 ## Actual Output
 10 events similar to:
