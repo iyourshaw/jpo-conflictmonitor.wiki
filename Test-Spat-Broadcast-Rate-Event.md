@@ -1,9 +1,11 @@
+
+[SpatBroadcastRate.csv](https://github.com/usdot-jpo-ode/jpo-conflictmonitor/files/13490946/SpatBroadcastRate.csv)
 # Test for SPAT Broadcast Rate Events
 
 ## Output Topic
 
-## Inputs
-A series of SPATs sent with an interval varying between 50 to 150 ms.
+## Input Script
+[Script: SpatBroadcastRate.csv](IntegrationTestScripts/SpatBroadcastRate.csv)
 
 ## Output Topic
 topic.CmSpatBroadcastRateEvents
