@@ -1,4 +1,4 @@
-# CmSignalStateEvents
+# CmStopLineStopEvents
 
 ## Inputs
 At the same intersection:
