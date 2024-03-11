@@ -1,4 +1,4 @@
-# CmSignalStateEvents
+# CmStopLinePassageEvents
 
 ## Inputs
 At the same intersection:
@@ -16,7 +16,7 @@ At the same intersection:
 [[/images/IntegrationTestScripts/ConnectionOfTravel-connected.png|Connected path through intersection]]
   
 ## Output Topic
-topic.CmSignalStateEvent
+topic.CmStopLinePassageEvent
 
 ## Expected Output
 One event with state "protected clearance"
@@ -25,7 +25,7 @@ One event with state "protected clearance"
 Intermittently produced:
 
 ```
-Topic: topic.CmSignalStateEvent
+Topic: topic.CmStopLinePassageEvent
 Key: -1_410D9F6A
 Offset: 0
 Timestamp: 1675376771383

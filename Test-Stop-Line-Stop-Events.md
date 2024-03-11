@@ -1,4 +1,4 @@
-# Signal Stop Events
+# Stop Line Stop Events
 
 ## Inputs
 At the same RSU/intersection ID:
@@ -15,7 +15,7 @@ At the same RSU/intersection ID:
 [[/images/IntegrationTestScripts/SignalStopEventTest.png|BSM path approaching and stopping]]
 
 ## Output Topic
-topic.CmSignalStopEvents
+topic.CmStopLineStopEvent
 
 ## Expected Output
 One Signal Stop Event including the signal state 'Stop And Remain', within 30 seconds
