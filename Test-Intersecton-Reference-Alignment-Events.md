@@ -6,7 +6,7 @@
 One MAP and several SPATs from the same RSU IP with different intersection ID and road regulator IDs.
 
 ## Test Data Files
-[Script-SPAT-MAP-unaligned.csv](IntegrationTestScripts/Script-SPAT-MAP-unaligned.csv)
+[Script-SPAT-MAP-unaligned.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/Script-SPAT-MAP-unaligned.csv)
 
 ## Output Topic
 topic.CmIntersectionReferenceAlignmentEvents

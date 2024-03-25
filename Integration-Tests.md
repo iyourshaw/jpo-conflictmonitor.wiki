@@ -2,7 +2,7 @@
 _Prerequesites_:
 
 A test machine with:
-* Java 11
+* Java 21
 * Docker
 * [Kafkacat/kcat](https://github.com/edenhill/kcat)
 
@@ -21,7 +21,7 @@ Follow the output topic, and optionally the input (OdeJson___) topics, for the t
 $ kafkacat -b localhost:9092 -G group topic.OdeBsmJson topic.CMBsmEvents -f '\nTopic: %t\nKey: %k\nOffset: %o\nTimestamp: %T\nValue: %s\n'
 ```
 
-Run scripts using the command line tool `script-runner-cli.jar` in the `/IntegrationTestScripts` folder.
+Run scripts using the command line tool `script-runner-cli.jar` in the `/jpo-conflictmonitor/scripts/IntegrationTestScripts` folder in the 'usdot-jpo-ode/jpo-conflictmonitor' repository.
 
 Example:
 ```bash

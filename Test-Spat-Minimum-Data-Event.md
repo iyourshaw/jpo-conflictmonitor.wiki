@@ -9,7 +9,7 @@ topic.CmSpatMinimumDataEvents
 One SPAT with messing required elements.
 
 ## Script File
-[Script: SPAT_MinData.csv](IntegrationTestScripts/SPAT_MinData.csv)
+[Script: SPAT_MinData.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/SPAT_MinData.csv)
 
 ## Expected Output
 One Minimum Data Event

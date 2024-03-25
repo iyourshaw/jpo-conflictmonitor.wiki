@@ -10,7 +10,7 @@ At the same RSU/intersection ID:
 
   
 # Test Script
-[ApproachAndStopAtLine.csv](IntegrationTestScripts/ApproachAndStopAtLine.csv)
+[ApproachAndStopAtLine.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/ApproachAndStopAtLine.csv)
 
 [[/images/IntegrationTestScripts/SignalStopEventTest.png|BSM path approaching and stopping]]
 

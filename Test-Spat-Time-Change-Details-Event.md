@@ -14,7 +14,7 @@ The test SPATS contain time change events for signal groups 2, 4 and 6.
 
 ## Test Script
 
-[Script: SPAT_TimeChangeDetails.csv](IntegrationTestScripts/SPAT_TimeChangeDetails.csv)
+[Script: SPAT_TimeChangeDetails.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/SPAT_TimeChangeDetails.csv)
 
 
 [SPAT Data: SPATData_TimeChangeDetailsEvents.jsonl](SPATData/SPATData_TimeChangeDetailsEvents.jsonl)

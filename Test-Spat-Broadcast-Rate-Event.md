@@ -5,7 +5,7 @@
 ## Output Topic
 
 ## Input Script
-[SpatBroadcastRate.csv](https://github.com/usdot-jpo-ode/jpo-conflictmonitor/files/13490946/SpatBroadcastRate.csv)
+[SpatBroadcastRate.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/SpatBroadcastRate.csv)
 
 ## Output Topic
 topic.CmSpatBroadcastRateEvents

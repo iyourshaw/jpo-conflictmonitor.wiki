@@ -12,7 +12,7 @@ At the same intersection:
 topic.CmLaneDirectionOfTravelEvent
 
 ## Test Script
-[Script: ConnectionOfTravel-connected.csv](IntegrationTestScripts/ConnectionOfTravel-connected.csv)
+[Script: ConnectionOfTravel-connected.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/ConnectionOfTravel-connected.csv)
 
 [BSM Data: BSM_Connected.jsonl](BSMData/BSM_Connected.jsonl)
 

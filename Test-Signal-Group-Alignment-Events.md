@@ -8,7 +8,7 @@ At the same intersection
 * SPATs every 100 ms with signal groups 3, 5, 7
 
 ## Test Script
-[SignalGroupAlignment-unaligned.csv](IntegrationTestScripts/SignalGroupAlignment-unaligned.csv)
+[SignalGroupAlignment-unaligned.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/SignalGroupAlignment-unaligned.csv)
 
 ## Output Topic
 topic.CmSignalGroupAlignmentEvents

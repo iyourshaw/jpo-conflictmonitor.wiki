@@ -4,7 +4,7 @@
 A series of BSMs
 
 ## Test Script
-[Script-BSMs.csv](IntegrationTestScripts/Script-BSMs.csv)
+[Script-BSMs.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/Script-BSMs.csv)
 
 [[/images/IntegrationTestScripts/BSMs.png|BSM path]]
 

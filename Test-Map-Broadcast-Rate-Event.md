@@ -10,7 +10,7 @@ topic.CmMapBroadcastRateEvents
 
 ## Test Script
 
-[Script: MAP_Validation.csv](IntegrationTestScripts/MAP_Validation.csv)
+[Script: MAP_Validation.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/MAP_Validation.csv)
 
 ## Expected Output
 Several events with both low and high numbers of messages.

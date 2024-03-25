@@ -9,7 +9,7 @@ topic.CmMapMinimumDataEvents
 A single MAP message with several missing elements.
 
 ## Test Script
-[Script: MAP_MinData.csv](IntegrationTestScripts/MAP_MinData.csv)
+[Script: MAP_MinData.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/MAP_MinData.csv)
 
 ## Expected Output
 One Minimum Data Event

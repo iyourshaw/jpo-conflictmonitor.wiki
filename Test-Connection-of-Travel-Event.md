@@ -9,7 +9,7 @@ At the same intersection:
 * BSMs - every 100 ms travelling straight through intersection on a connected path
 
 ## Test Script
-[Script: ConnectionOfTravel-connected.csv](IntegrationTestScripts/ConnectionOfTravel-connected.csv)
+[Script: ConnectionOfTravel-connected.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/ConnectionOfTravel-connected.csv)
 
 [BSM Data: Connected](BSMData/BSM_Connected.jsonl)
 
