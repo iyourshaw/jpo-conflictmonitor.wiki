@@ -19,7 +19,9 @@ At the same intersection:
 topic.CmConnectionOfTravelEvent
 
 ## Expected Output
-One Connection of Travel Event
+One Connection of Travel Event on the topic.
+
+In Conflict Visualizer Data Selector Query, one ConnectionOfTravelEvent under intersection ID 12109.
 
 ## Actual Output
 ```
@@ -41,8 +43,12 @@ Value:
 }
 ```
 
+Visualizer:
+[[/images/IntegrationTestScripts/ConnectionOfTravel-connected-visualizer.png|Connection of Travel Visualizer Query]]
+
 ## Comments
 - Connection ID does not match signal group ID (should be 2)
+- Region in 'source' should be -1
 
 
 # 2. Unconnected Path
