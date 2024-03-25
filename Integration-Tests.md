@@ -17,12 +17,14 @@ Run the following applications in Docker:
 
 ## Conflict Visualizer
 
-View output in the Conflict Visualizer GUI.
+The output of the Conflict Monitor can be viewed in the Conflict Visualizer GUI.
+
+With the Visualizer running in Docker, access the visualizer using a browser pointed to `http://localhost:3000`, and view the Notifications and Map for the query being run.
 
 
 ## Use kcat to view kafka topics directly
 
-Optionally, as an alternative to viewing events in the Conflict Visualizer GUI, the command line tool kcat can be used to directly view activity on kafka topics.
+The command line tool kcat can be used to directly view activity on kafka topics.
 
 Kafa must be mapped to localhost:9092.
 
