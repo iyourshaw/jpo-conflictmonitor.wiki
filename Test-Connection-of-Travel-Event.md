@@ -22,28 +22,28 @@ topic.CmConnectionOfTravelEvent
 One Connection of Travel Event
 
 ## Actual Output
-Intermittent result.
 ```
 Topic: topic.CmConnectionOfTravelEvent
-Key: 12109_2_14
-Offset: 4
-Timestamp: 1675374284704
+Key: {"rsuId":"10.11.81.12","intersectionId":12109,"region":0}
+Offset: 0
+Timestamp: 1711342287129
 Value: 
 {
-    "eventGeneratedAt":1675374284796,
+    "eventGeneratedAt":1711342287196,
     "eventType":"ConnectionOfTravel",
-    "timestamp":0,
-    "roadRegulatorId":-1,
-    "intersectionId":12109,
-    "ingressLaneId":2,
-    "egressLaneId":14,
-    "connectionId":1
+    "intersectionID":12109,
+    "roadRegulatorID":-1,
+    "timestamp":1711342267214,
+    "ingressLaneID":2,
+    "egressLaneID":14,
+    "source":"{ rsuId='10.11.81.12', intersectionId='12109', region='0'}",
+    "connectionID":1
 }
 ```
 
 ## Comments
 - Connection ID does not match signal group ID (should be 2)
-- Intermittently produces no event.
+
 
 # 2. Unconnected Path
 
