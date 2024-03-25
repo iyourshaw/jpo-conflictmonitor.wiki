@@ -13,7 +13,7 @@ A series of BSMs with no MAP message.
 topic.CmBsmEvents
 
 ## Expected Output
-One BsmEvent produced on the unpartitioned topic within 30 seconds.
+One BsmEvent produced on the topic within 30 seconds.
 
 ## Actual Output
 ```
@@ -33,4 +33,4 @@ Value:
 ```
 
 ## Comments
-If the MAP message for this intersection has been sent prior to this test, result may differ from the above.
+If the MAP message for this intersection has been sent prior to this test, the result may differ from the above.
