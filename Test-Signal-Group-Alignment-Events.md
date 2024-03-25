@@ -49,7 +49,7 @@ At Same Intersectionm, with matching signal groups 2, 4, 6:
 * SPAT, send interval 100 ms
 
 ### Test Script
-[SignalGroupAlignment-aligned.csv](IntegrationTestScripts/SignalGroupAlignment-aligned.csv)
+[SignalGroupAlignment-aligned.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/SignalGroupAlignment-aligned.csv)
 
 
 ## Expected Output

@@ -53,7 +53,7 @@ Value:
 * BSMs, 100 ms, entering the intersection on a ingress lane then making a u-turn and exiting onto an unconnected egress lane. 
 
 ## Test Script
-[Script: ConnectionOfTravel-u-turn.csv](IntegrationTestScripts/ConnectionOfTravel-u-turn.csv)
+[Script: ConnectionOfTravel-u-turn.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/ConnectionOfTravel-u-turn.csv)
 
 [BSM Data: U-Turn](BSMData/BSM_UTurn.jsonl)
 

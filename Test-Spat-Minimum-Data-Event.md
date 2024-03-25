@@ -50,7 +50,7 @@ Value:
 One Valid SPAT message
 
 ## Test Script
-[Script: SPAT_MinData-valid.csv](IntegrationTestScripts/SPAT_MinData-valid.csv)
+[Script: SPAT_MinData-valid.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/SPAT_MinData-valid.csv)
 
 ## Expected Output
 No event.

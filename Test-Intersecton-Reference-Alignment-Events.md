@@ -44,7 +44,7 @@ One MAP and several SPATs with matching RSU IP, intersection IDs, and road regul
 SPAT send interval 100 ms.
 
 ### Test Data Files
-[Script-SPAT-MAP.csv](IntegrationTestScripts/Script-SPAT-MAP.csv)
+[Script-SPAT-MAP.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/Script-SPAT-MAP.csv)
 
 ## Expected Output
 No events.

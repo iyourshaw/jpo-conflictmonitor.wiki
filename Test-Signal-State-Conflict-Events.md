@@ -53,7 +53,7 @@ Value:
   * PermissiveMovementAllowed [2,4,6]
 
 ## Test Script
-[Script-SignalStateConflict-Permissive.csv](IntegrationTestScripts/Script-SignalStateConflict-Permissive.csv)
+[Script-SignalStateConflict-Permissive.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/Script-SignalStateConflict-Permissive.csv)
 
 ## Expected Output
 Signal State Conflict Events for each SPAT sent

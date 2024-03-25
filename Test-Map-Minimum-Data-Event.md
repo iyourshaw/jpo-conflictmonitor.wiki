@@ -60,7 +60,7 @@ Value:
 One valid MAP message.
 
 ## Test Script
-[Script: MAP_MinData-valid.csv](IntegrationTestScripts/MAP_MinData-valid.csv)
+[Script: MAP_MinData-valid.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/MAP_MinData-valid.csv)
 
 ## Expected Output
 No event.
