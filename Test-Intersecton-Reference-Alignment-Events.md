@@ -5,6 +5,10 @@
 ## Inputs
 One MAP and several SPATs from the same RSU IP with different intersection ID and road regulator IDs.
 
+MAP: intersection ID = 12109, road regulator ID = 1
+
+SPAT: intersection ID = 99999, road regulator ID = 9
+
 ## Test Data Files
 [Script-SPAT-MAP-unaligned.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/Script-SPAT-MAP-unaligned.csv)
 
@@ -15,26 +19,28 @@ topic.CmIntersectionReferenceAlignmentEvents
 Several alignment events.
 
 ## Actual Output
-Several events like
+Several events similar to:
 ```
 Topic: topic.CmIntersectionReferenceAlignmentEvents
-Key: {"rsuId":"10.11.81.12","intersectionId":99999}
-Offset: 145
-Timestamp: 1675208628902
+Key: {"rsuId":"10.11.81.12","intersectionId":99999,"region":9}
+Offset: 8
+Timestamp: 1711495517118
 Value: 
 {
-	"eventGeneratedAt":1675208629095,
+	"eventGeneratedAt":1711495517132,
 	"eventType":"IntersectionReferenceAlignment",
-	"sourceID":"{\"rsuId\":\"10.11.81.12\",\"intersectionId\":99999}",
-	"timestamp":1675208628893,
-	"spatRoadRegulatorIds":[9],
-	"spatIntersectionIds":[99999]
+	"intersectionID":99999,
+	"roadRegulatorID":9,
+	"source":"{\"rsuId\":\"10.11.81.12\",\"intersectionId\":99999,\"region\":9}",
+	"timestamp":1711495517115,
+	"spatRegulatorIntersectionIds":[{"roadRegulatorId":9,"intersectionId":99999}],
+	"mapRegulatorIntersectionIds":[{}]
 }
 ```
 
 ## Comments
-- Event should list the MAP IDs
-- Source ID should be RSU ID
+- MAP regulator ID and intersection ID are missing
+
 
 
 # 2. Should not produce Alignment Event
@@ -43,6 +49,9 @@ Value:
 One MAP and several SPATs with matching RSU IP, intersection IDs, and road regulator IDs.
 SPAT send interval 100 ms.
 
+Intersection ID = 12109, road regulator ID = 1 for both
+
+
 ### Test Data Files
 [Script-SPAT-MAP.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/Script-SPAT-MAP.csv)
 
@@ -50,23 +59,25 @@ SPAT send interval 100 ms.
 No events.
 
 ## Actual Output
-Several events like:
+One event like:
 ```
 Topic: topic.CmIntersectionReferenceAlignmentEvents
-Key: {"rsuId":"10.11.81.12","intersectionId":12109}
-Offset: 128
-Timestamp: 1675207572886
+Key: {"rsuId":"10.11.81.12","intersectionId":12109,"region":1}
+Offset: 0
+Timestamp: 1711494895607
 Value: 
 {
-	"eventGeneratedAt": 1675207572900,
-	"eventType": "IntersectionReferenceAlignment",
-	"sourceID": "{\"rsuId\":\"10.11.81.12\",\"intersectionId\":12109}",
-	"timestamp": 1675207572880,
-	"spatRoadRegulatorIds": [1],
-	"spatIntersectionIds": [12109]
+	"eventGeneratedAt":1711494896927,
+	"eventType":"IntersectionReferenceAlignment",
+	"intersectionID":12109,
+	"roadRegulatorID":1,
+	"source":"{\"rsuId\":\"10.11.81.12\",\"intersectionId\":12109,\"region\":1}",
+	"timestamp":1711494895600,
+	"spatRegulatorIntersectionIds":[{"roadRegulatorId":1,"intersectionId":12109}],
+	"mapRegulatorIntersectionIds":[{}]
 }
 ```
 
 ## Comments
-Unexpected events.
+Unexpected event.  MAP intersection ID and road regulator ID missing.
 
