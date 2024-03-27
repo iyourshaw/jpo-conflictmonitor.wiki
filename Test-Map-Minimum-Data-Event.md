@@ -17,20 +17,18 @@ One Minimum Data Event
 ## Actual Output
 ```
 Topic: topic.CmMapMinimumDataEvents
-Key: {"rsuId":"10.11.81.12","intersectionId":12109}
-Offset: 522
-Timestamp: 1675469244890
+Key: {"rsuId":"10.11.81.12","intersectionId":12109,"region":-1}
+Offset: 69
+Timestamp: 1711510247285
 Value: 
 {
-	"eventGeneratedAt": 1675469245938,
-	"eventType": "MapMinimumDataEvent",
-	"sourceDeviceId": "10.11.81.12",
-	"intersectionId": 12109,
-	"timePeriod": {
-		"beginTimestamp": 1675469240000,
-		"endTimestamp": 1675469250000
-	},
-	"missingDataElements": [
+	"eventGeneratedAt":1711510247650,
+	"eventType":"MapMinimumData",
+	"intersectionID":12109,
+	"roadRegulatorID":-1,
+	"source":"{ rsuId='10.11.81.12', intersectionId='12109', region='-1'}",
+	"timePeriod":{"beginTimestamp":1711510240000,"endTimestamp":1711510250000},
+	"missingDataElements":[
 		"$.payload.data.intersections.intersectionGeometry[0].id.region: null found, integer expected (#/$defs/J2735RoadRegulatorID/type)",
 		"$.payload.data.intersections.intersectionGeometry[0].laneSet.GenericLane[3].connectsTo: null found, object expected (#/$defs/J2735ConnectsToList_Wrapper/type)",
 		"$.payload.data.intersections.intersectionGeometry[0].laneSet.GenericLane[3].maneuvers: null found, object expected (#/$defs/J2735AllowedManeuvers/type)",
