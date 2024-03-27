@@ -417,5 +417,5 @@ Value:
 All the events are for signal group 4 with "firstTimeMarkType" and "secondTimeMarkType" equal to 0.
 
 ## Comments
-
+-Key is concatenated string
 

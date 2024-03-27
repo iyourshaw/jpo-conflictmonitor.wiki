@@ -26,31 +26,31 @@ Intermittently produced:
 
 ```
 Topic: topic.CmStopLinePassageEvent
-Key: -1_410D9F6A
-Offset: 0
-Timestamp: 1675376771383
+Key: {"rsuId":"10.11.81.12","intersectionId":12109,"region":0}
+Offset: 1
+Timestamp: 1711564897080
 Value: 
 {
-    "eventGeneratedAt":1675376771482,
-    "eventType":"SignalState",
-    "timestamp":1675376758684,
-    "roadRegulatorID":-1,
-    "ingressLane":2,
-    "egressLane":14,
-    "connectionID":1,
-    "eventState":"PROTECTED_CLEARANCE",
-    "vehicleID":"410D9F6A",
-    "latitude":-105.09074479990207,
-    "longitude":-105.09074479990207,
-    "heading":351.1,
-    "speed":22.39,
-    "signalGroup":2
+  "eventGeneratedAt":1711564897126,
+  "eventType":"StopLinePassage",
+  "intersectionID":12109,
+  "roadRegulatorID":-1,
+  "source":"{ rsuId='10.11.81.12', intersectionId='12109', region='0'}",
+  "timestamp":1711564880881,
+  "ingressLane":2,
+  "egressLane":14,
+  "connectionID":2,
+  "eventState":"PROTECTED_CLEARANCE",
+  "vehicleID":"185C4E4E",
+  "latitude":39.58789455203992,
+  "longitude":-105.09074479990207,
+  "heading":351.1,
+  "speed":22.39,
+  "signalGroup":2,
+  "key":"-1_12109_185C4E4E"
 }
 
 ```
 
 ## Comments
-- Intermittent result, sometimes no event is produced.
-- Latitude is incorrect.
-- What is "ConnectionID"?
-- Event could be geojson
+
