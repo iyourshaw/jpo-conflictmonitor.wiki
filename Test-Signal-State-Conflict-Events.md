@@ -10,7 +10,7 @@
 * A MAP at the same intersection sent every 1000 ms.
 
 ## Test Script
-[Script-SignalStateConflict-Protected.csv]([IntegrationTestScripts](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts)/Script-SignalStateConflict-Protected.csv)
+[Script-SignalStateConflict-Protected.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/Script-SignalStateConflict-Permissive.csv)
 
 ## Output Topic
 topic.CmSignalStateConflictEvents
