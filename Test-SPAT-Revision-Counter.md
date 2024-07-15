@@ -29,4 +29,4 @@ Topic: topic.CmSpatRevisionCounterEvent
 ```
 
 ## Comments
-If the SPAT message for this intersection has been sent prior to this test, the result may differ from the above.
+If the SPAT messages for this intersection has been sent prior to this test, the result may differ from the above.
