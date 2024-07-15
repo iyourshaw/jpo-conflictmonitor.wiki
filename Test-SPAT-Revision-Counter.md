@@ -10,14 +10,14 @@ The third message generates the first revision counter event, as the separation 
 
 
 ## Output Kafka Topic
-topic.CmSpatRevisionCounterEvent
+topic.CmSpatRevisionCounterEvents
 
 ## Expected Output
 Two SpatRevisionCounterEvent produced on the topic within 30 seconds.
 
 ## Actual Output
 ```
-Topic: topic.CmSpatRevisionCounterEvent
+Topic: topic.CmSpatRevisionCounterEvents
 
 % Waiting for group rebalance
 % Group grouph rebalanced (memberid rdkafka-19a51496-0d57-436a-b9aa-912e41cdc247): assigned: topic.CmSpatRevisionCounterEvents [0]
