@@ -17,6 +17,8 @@ Two SpatRevisionCounterEvent produced on the topic within 30 seconds.
 
 ## Actual Output
 ```
+Topic: topic.CmSpatRevisionCounterEvent
+
 % Waiting for group rebalance
 % Group grouph rebalanced (memberid rdkafka-19a51496-0d57-436a-b9aa-912e41cdc247): assigned: topic.CmSpatRevisionCounterEvents [0]
 % Reached end of topic topic.CmSpatRevisionCounterEvents [0] at offset 105
