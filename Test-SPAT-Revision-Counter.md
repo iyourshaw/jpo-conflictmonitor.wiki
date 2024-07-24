@@ -6,7 +6,7 @@ A series of processed SPAT Messages. The first 2 are sent at the same time, whil
 The third message generates the first revision counter event, as the separation of timing misaligns the signal state timing, which should have also triggered a revision count update. The last message triggers the second revision counter event, when the main body of the SPAT changes without updating the revision count.
 
 ## Test Script
-[Spat_Revisions.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/ProcessedSpat_Revisions.csv)
+[ProcessedSpat_Revisions.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/ProcessedSpat_Revisions.csv)
 
 
 ## Output Kafka Topic
