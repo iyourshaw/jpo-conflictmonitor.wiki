@@ -6,7 +6,7 @@ A series of BSM Messages. The first 2 are sent at the same time, while the rest 
 Only the last message should trigger a revision counter event, when the BSM message changes without updating the revision count.
 
 ## Test Script
-[Spat_Revisions.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/BSM_Revisions.csv)
+[BSM_Revisions.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/BSM_Revisions.csv)
 
 ## Output Kafka Topic
 topic.CmBsmRevisionCounterEvents
