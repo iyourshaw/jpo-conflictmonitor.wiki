@@ -6,7 +6,7 @@ A series of processed MAP Messages. The first 2 are sent at the same time, while
 Only the last message should trigger a revision counter event, when the MAP message changes without updating the revision count.
 
 ## Test Script
-[Spat_Revisions.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/ProcessedMap_Revisions.csv)
+[ProcessedMap_Revisions.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/ProcessedMap_Revisions.csv)
 
 ## Output Kafka Topic
 topic.CmMapRevisionCounterEvents
