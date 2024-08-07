@@ -12,7 +12,7 @@ Only the last message should trigger a revision counter event, when the MAP mess
 topic.CmMapRevisionCounterEvents
 
 ## Expected Output
-Two MapRevisionCounterEvents produced on the topic within 30 seconds.
+One MapRevisionCounterEvents produced on the topic within 30 seconds.
 
 ## Actual Output
 ```
