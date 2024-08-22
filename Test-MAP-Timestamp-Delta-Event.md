@@ -16,7 +16,7 @@ A series of 4 `ProcessedMap` messages with the `OdeReceivedAt` time offset relat
 
 ## Expected Output
 ### Events
-The first MAP should not produce and events.  The other 3 should produce 3 events similar to:
+The first MAP should not produce any events.  The other 3 should produce 3 events similar to:
 
 ```
 Topic: topic.CmTimestampDeltaEvent
