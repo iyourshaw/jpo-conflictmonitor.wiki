@@ -1,4 +1,4 @@
-# SPat Timestamp Delta Events and Notifications
+# SPaT Timestamp Delta Events and Notifications
 
 ## Inputs
 A series of 4 `ProcessedSpat` messages with the `OdeReceivedAt` time offset relative to `utcTimestamp` by:
