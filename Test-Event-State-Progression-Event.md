@@ -1,4 +1,4 @@
-# Illegal SPaT Transition Events and Notifications
+# Event State Progression Events and Notifications
 
 ## Inputs
 A few seconds of  ProcessedSpat data for an intersection that transitions from:
