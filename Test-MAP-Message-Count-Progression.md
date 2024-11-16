@@ -3,7 +3,7 @@
 ## Inputs
 A series of processed MAP Messages. In the first half, the msgIssueRevision field increments exactly as it should each time, while the Revision field's changes are exercised. After 8 messages comes a 6-second pause, then the process repeats as it exercises msgIssueRevision changes while Revision increments according to specifications.
 1. A baseline MAP.
-2. 500 ms later, a changed MAP with an incremented message count.
+2. 1 second later, a changed MAP with an incremented message count.
 3. 500 ms later, a changed MAP with the same message count. This generates an event, because the change should have led to a message count increment.
 4. 500 ms later, a changed MAP with a message count increased by 10. This generates an event, because the message count should have only increased by 1.
 5. 500 ms later, a changed MAP with an incremented message count.
