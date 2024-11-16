@@ -3,7 +3,7 @@
 ## Inputs
 A series of BSM Messages:
 1. A baseline BSM.
-2. 200 ms later, a changed BSM with an incremented message count.
+2. 1 second later, a changed BSM with an incremented message count.
 3. 200 ms later, a changed BSM with the same message count. This generates an event, because the change should have led to a message count increment.
 4. 200 ms later, a changed BSM with a message count increased by 10. This generates an event, because the message count should have only increased by 1.
 5. 200 ms later, a changed BSM with an incremented message count.
