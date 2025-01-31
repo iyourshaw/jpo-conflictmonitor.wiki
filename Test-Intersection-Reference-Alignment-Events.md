@@ -1,5 +1,7 @@
 # Intersection Reference Alignment Event
 
+Intersection Reference Alignment Events can be configured to enable aggregation using the `map.spat.message.assessment.aggregateIntersectionReferenceAlignmentEvents` configuration setting, or the `ENABLE_AGGREGATE_INTERSECTION_REFERENCE_ALIGNMENT_EVENTS` environment variable.  If aggregation is enabled, events will be delayed by up to the configured `aggregation.interval`, which is 60 seconds by default.
+
 # 1. Should produce Alignment Event
 
 ## Inputs
@@ -13,7 +15,12 @@ SPAT: intersection ID = 99999, road regulator ID = 9
 [Script-SPAT-MAP-unaligned.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/Script-SPAT-MAP-unaligned.csv)
 
 ## Output Topic
-topic.CmIntersectionReferenceAlignmentEvents
+
+If aggregation is enabled, events are output to:
+* `topic.CmIntersectionReferenceAlignmentEventAggregation`
+
+If aggregation is disabled, events are output to:
+* `topic.CmIntersectionReferenceAlignmentEvents`
 
 ## Expected Output
 Several alignment events.
