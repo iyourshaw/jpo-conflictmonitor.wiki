@@ -1,7 +1,15 @@
 # Test for MAP Minimum Data Events
 
-## Output Topic
+Note: MAP Minimum Data Events can be configured to enable aggregation using the `map.validation.aggregateMinimumDataEvents` configuration setting, or the `ENABLE_AGGREGATE_MAP_MINIMUM_DATA_EVENTS` environment variable.  If aggregation is enabled, events will be delayed by up to the configured `aggregation.interval`, which is 60 seconds by default.
+
+## Output Topics
 topic.CmMapMinimumDataEvents
+
+If aggregation is enabled, events are output to:
+* `topic.CmMapMinimumDataEventAggregation`
+
+If aggregation is disabled, events are output to:
+* `topic.CmMapMinimumDataEvents`
 
 # 1. MAP with Missing Elements
 

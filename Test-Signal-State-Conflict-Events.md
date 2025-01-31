@@ -1,5 +1,7 @@
 # Tests for CmSignalStateConflictEvents
 
+Note: Signal State Conflict Events can be configured to enable aggregation using the `map.spat.message.assessment.aggregateSignalStateConflictEvents` configuration setting, or the `ENABLE_AGGREGATE_SIGNAL_STATE_CONFLICT_EVENTS` environment variable.  If aggregation is enabled, events will be delayed by up to the configured `aggregation.interval`, which is 60 seconds by default.
+
 # 1. Protected Conflict
 
 ## Inputs
@@ -12,8 +14,13 @@
 ## Test Script
 [Script-SignalStateConflict-Protected.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/Script-SignalStateConflict-Permissive.csv)
 
-## Output Topic
-topic.CmSignalStateConflictEvents
+## Output Topics
+
+If aggregation is enabled, events are output to:
+* `topic.CmSignalStateConflictEventAggregation`
+
+If aggregation is disabled, events are output to:
+* `topic.CmSignalStateConflictEvents`
   
 ## Expected Output
 Several State Conflict Events

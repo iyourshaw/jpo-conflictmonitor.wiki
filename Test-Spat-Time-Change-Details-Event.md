@@ -1,7 +1,14 @@
 # Test for SPAT Time Change Details Events
 
-## Output Topic
-topic.CmSpatTimeChangeDetailsEvent
+Note: SPAT Time Change Details Events can be configured to enable aggregation using the `spat.time.change.details.aggregateEvents` configuration setting, or the `ENABLE_AGGREGATE_SPAT_TIME_CHANGE_DETAILS_EVENTS` environment variable.  If aggregation is enabled, events will be delayed by up to the configured `aggregation.interval`, which is 60 seconds by default.
+
+## Output Topics
+
+If aggregation is enabled, events are output to:
+* `topic.CmIntersectionReferenceAlignmentEventAggregation`
+
+If aggregation is disabled, events are output to:
+* `topic.CmSpatTimeChangeDetailsEvent`
 
 ## Inputs
 * SPATs containing one or more examples of each type of time change event between consecutive SPAT for the same signal group and event;

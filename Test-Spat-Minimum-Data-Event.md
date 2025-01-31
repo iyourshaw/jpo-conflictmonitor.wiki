@@ -1,7 +1,14 @@
 # Test for SPAT Minimum Data Events
 
-## Output Topic
-topic.CmSpatMinimumDataEvents
+Note: SPAT Minimum Data Events can be configured to enable aggregation using the `spat.validation.aggregateMinimumDataEvents` configuration setting, or the `ENABLE_AGGREGATE_SPAT_MINIMUM_DATA_EVENTS` environment variable.  If aggregation is enabled, events will be delayed by up to the configured `aggregation.interval`, which is 60 seconds by default.
+
+## Output Topics
+
+If aggregation is enabled, events are output to:
+* `topic.CmSpatMinimumDataEventAggregation`
+
+If aggregation is disabled, events are output to:
+* `topic.CmSpatMinimumDataEvents`
 
 # 1. SPAT with Missing Elements
 
