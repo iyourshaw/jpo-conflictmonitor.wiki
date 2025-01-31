@@ -45,5 +45,5 @@ Topic: topic.CmSpatMessageCountProgressionEvents
 ### Comments
 If the SPAT messages for this intersection has been sent prior to this test, the result may differ from the above.
 
-## Withoug Aggregation
+## Without Aggregation
 TODO
