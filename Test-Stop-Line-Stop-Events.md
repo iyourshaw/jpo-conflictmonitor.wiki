@@ -21,6 +21,10 @@ topic.CmStopLineStopEvent
 One Signal Stop Event including the signal state 'Stop And Remain', within 30 seconds
 
 ## Actual Output
+### Intermittent Behavior
+Sometimes the event is produced and sometimes it is not.
+
+### Contents When Produced
 ```
 Topic: topic.CmStopLineStopEvent
 Key: {"rsuId":"10.11.81.12","intersectionId":12109,"region":0}
