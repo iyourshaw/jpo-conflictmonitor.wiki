@@ -26,10 +26,12 @@ The test SPATS contain time change events for signal groups 2, 4 and 6.
 
 [SPAT Data: SPATData_TimeChangeDetailsEvents.jsonl](SPATData/SPATData_TimeChangeDetailsEvents.jsonl)
 
-## Expected Output
+## With Aggregation
+
+### Expected Output
 One or several events for each type of time change detail.
 
-## Actual Output
+### Actual Output
 
 ```
 Topic: topic.CmSpatTimeChangeDetailsEvent
@@ -423,6 +425,8 @@ Value:
 ```
 All the events are for signal group 4 with "firstTimeMarkType" and "secondTimeMarkType" equal to 0.
 
-## Comments
+### Comments
 -Key is concatenated string
 
+## With Aggregation
+TODO

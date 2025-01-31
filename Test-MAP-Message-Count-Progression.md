@@ -24,11 +24,13 @@ If aggregation is enabled, events are output to:
 If aggregation is disabled, events are output to:
 * `topic.CmMapMessageCountProgressionEvents`
 
-## Expected Output
+## Without Aggregation
+
+### Expected Output
 
 Four MapMessageCountProgressionEvents produced on the topic within 30 seconds; the first 2 are caused by inconsistencies with the Revision field while the second two are caused by inconsistencies with the MsgIssueRevision field.
 
-## Actual Output
+### Actual Output
 
 ```
 Topic: topic.CmMapMessageCountProgressionEvents
@@ -45,5 +47,8 @@ Topic: topic.CmMapMessageCountProgressionEvents
 % Reached end of topic topic.CmMapMessageCountProgressionEvents [0] at offset 4
 ```
 
-## Comments
+### Comments
 If the MAP messages for this intersection has been sent prior to this test, the result may differ from the above. Re-running the script within 5 seconds of finishing the previous run may trigger an additional event as the message count jumps from 7 to 115 within the time window.
+
+## With Aggregation
+TODO

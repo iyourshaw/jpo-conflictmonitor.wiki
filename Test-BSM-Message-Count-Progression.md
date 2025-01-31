@@ -24,10 +24,12 @@ If aggregation is enabled, events are output to:
 If aggregation is disabled, events are output to:
 * `topic.CmBsmMessageCountProgressionEvents`
 
-## Expected Output
+## Without Aggregation
+
+### Expected Output
 Two BsmMessageCountProgressionEvent produced on the topic within 30 seconds.
 
-## Actual Output
+### Actual Output
 ```
 Topic: topic.CmBsmMessageCountProgressionEvents
 % Waiting for group rebalance
@@ -38,5 +40,10 @@ Topic: topic.CmBsmMessageCountProgressionEvents
 % Reached end of topic topic.CmBsmMessageCountProgressionEvents [0] at offset 2
 ```
 
-## Comments
+### Comments
 If the BSM messages for this intersection has been sent prior to this test, the result may differ from the above.
+
+## With Aggregation
+TODO
+
+

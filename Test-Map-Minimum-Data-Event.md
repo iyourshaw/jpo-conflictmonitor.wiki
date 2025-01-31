@@ -19,10 +19,12 @@ A single MAP message with several missing elements.
 ## Test Script
 [Script: MAP_MinData.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/MAP_MinData.csv)
 
-## Expected Output
+## Without Aggregation
+
+### Expected Output
 One Minimum Data Event
 
-## Actual Output
+### Actual Output
 ```
 Topic: topic.CmMapMinimumDataEvents
 Key: {"rsuId":"10.11.81.12","intersectionId":12109,"region":-1}
@@ -58,7 +60,10 @@ Value:
 
 ```
 
-## Comments
+### Comments
+
+## With Aggregation
+TODO
 
 # 2. Valid MAP
 
@@ -68,10 +73,12 @@ One valid MAP message.
 ## Test Script
 [Script: MAP_MinData-valid.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/MAP_MinData-valid.csv)
 
-## Expected Output
+## With or Without Aggregation
+
+### Expected Output
 No event.
 
-## Actual Output
+### Actual Output
 No Event
 
-## Comments
+### Comments

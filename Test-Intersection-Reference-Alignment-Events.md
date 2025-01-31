@@ -22,10 +22,12 @@ If aggregation is enabled, events are output to:
 If aggregation is disabled, events are output to:
 * `topic.CmIntersectionReferenceAlignmentEvents`
 
-## Expected Output
+## Without Aggregation
+
+### Expected Output
 Several alignment events.
 
-## Actual Output
+### Actual Output
 Several events similar to:
 ```
 Topic: topic.CmIntersectionReferenceAlignmentEvents
@@ -45,6 +47,9 @@ Value:
 }
 ```
 
+## With Aggregation
+TODO
+
 ## Comments
 - MAP regulator ID and intersection ID are missing
 
@@ -62,10 +67,12 @@ Intersection ID = 12109, road regulator ID = 1 for both
 ### Test Data Files
 [Script-SPAT-MAP.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/Script-SPAT-MAP.csv)
 
-## Expected Output
+## Without Aggregation
+
+### Expected Output
 No events.
 
-## Actual Output
+### Actual Output
 One event like:
 ```
 Topic: topic.CmIntersectionReferenceAlignmentEvents
@@ -85,6 +92,10 @@ Value:
 }
 ```
 
-## Comments
+### Comments
 Unexpected event.  MAP intersection ID and road regulator ID missing.
+
+## With Aggregation
+TODO
+
 

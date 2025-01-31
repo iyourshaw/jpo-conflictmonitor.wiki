@@ -20,10 +20,12 @@ If aggregation is enabled, events are output to:
 If aggregation is disabled, events are output to:
 * `topic.CmSignalGroupAlignmentEvents`
 
-## Expected Output
+## Without Aggregation
+
+### Expected Output
 Several Signal Group Alignment Events
 
-## Actual Output
+### Actual Output
 Several events similar to:
 ```
 
@@ -45,10 +47,12 @@ Value:
 }
 ```
 
-## Comments
+### Comments
 - Road Regulator ID property should be -1
 - mapSignalGroupIds has extra "null" in array
 
+## With Aggregation
+TODO
 
 # 2. Should not produce events
 
@@ -57,14 +61,15 @@ At Same Intersection, with matching signal groups 2, 4, 6:
 * MAP, send interval 1000 ms
 * SPAT, send interval 100 ms
 
-### Test Script
+## Test Script
 [SignalGroupAlignment-aligned.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/SignalGroupAlignment-aligned.csv)
 
+## With or Without Aggregation
 
-## Expected Output
+### Expected Output
 No Event
 
-## Actual Output
+### Actual Output
 ```
 Topic: topic.CmSignalGroupAlignmentEvents
 Key: {"rsuId":"10.11.81.12","intersectionId":12109,"region":-1}
@@ -83,7 +88,7 @@ Value:
 }
 ```
 
-## Comments
+### Comments
 - Unexpected events
 - Map signal group IDs array has extraneous null
 - Road Regulator ID property should be -1

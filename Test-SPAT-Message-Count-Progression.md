@@ -25,10 +25,12 @@ If aggregation is enabled, events are output to:
 If aggregation is disabled, events are output to:
 * `topic.CmSpatMessageCountProgressionEvents`
 
-## Expected Output
+## With Aggregation
+
+### Expected Output
 Two SpatMessageCountProgressionEvents produced on the topic within 30 seconds.
 
-## Actual Output
+### Actual Output
 ```
 Topic: topic.CmSpatMessageCountProgressionEvents
 
@@ -40,5 +42,8 @@ Topic: topic.CmSpatMessageCountProgressionEvents
 % Reached end of topic topic.CmSpatMessageCountProgressionEvents [0] at offset 2
 ```
 
-## Comments
+### Comments
 If the SPAT messages for this intersection has been sent prior to this test, the result may differ from the above.
+
+## Withoug Aggregation
+TODO

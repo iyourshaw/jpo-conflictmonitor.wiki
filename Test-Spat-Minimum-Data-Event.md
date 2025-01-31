@@ -18,10 +18,12 @@ One SPAT with missing required elements.
 ## Script File
 [Script: SPAT_MinData.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/SPAT_MinData.csv)
 
-## Expected Output
+## With Aggregation
+
+### Expected Output
 One Minimum Data Event
 
-## Actual Output
+### Actual Output
 ```
 Topic: topic.CmSpatMinimumDataEvents
 Key: {"rsuId":"10.11.81.12","intersectionId":12109,"region":-1}
@@ -49,7 +51,7 @@ Value:
 }
 ```
 
-## Comments
+### Comments
 - Spat validation string is missing JSON path to identify missing item, should look like the following, or at least contain the name of the property, eg. "startTime", "nextTime":
 ```
 "missingDataElements": [
@@ -63,6 +65,8 @@ Value:
 	]
 ```
 
+## Without Aggregation
+TODO
 
 # 2. Valid SPAT
 
@@ -72,10 +76,12 @@ One Valid SPAT message
 ## Test Script
 [Script: SPAT_MinData-valid.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/SPAT_MinData-valid.csv)
 
-## Expected Output
+## With or Without Aggregation
+
+### Expected Output
 No event.
 
-## Actual Output
+### Actual Output
 No event.
 
-## Comments
+### Comments

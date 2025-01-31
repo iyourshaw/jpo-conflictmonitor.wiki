@@ -42,8 +42,9 @@ If aggregation is disabled, events and notifications are output to:
 * `topic.CmEventStateProgressionEvent`
 * `topic.CmEventStateProgressionNotification`
 
-## Expected Output
-### Events
+## Without Aggregation
+### Expected Output
+#### Events
 
 The first run produces one event for signal group 6:
 
@@ -138,7 +139,7 @@ Value: {
 }
 ```
 
-### Notifications
+#### Notifications
 
 One notification for every event.
 
@@ -286,6 +287,9 @@ Value: {
 
 
 ```
+
+## With Aggregation
+TODO
 
 ## Comments
 For testing, the debug flag, `event.state.progression.debug` can be set to `true` to view all SPAT transitions for all signal groups, including legal transitions, in the application log, which produces output similar to:

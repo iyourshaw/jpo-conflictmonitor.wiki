@@ -22,10 +22,12 @@ If aggregation is enabled, events are output to:
 If aggregation is disabled, events are output to:
 * `topic.CmSignalStateConflictEvents`
   
-## Expected Output
+## Without Aggregation
+
+### Expected Output
 Several State Conflict Events
 
-## Actual Output
+### Actual Output
 Several events like
 ```
 Topic: topic.CmSignalStateConflictEvents
@@ -50,7 +52,9 @@ Value:
 ```
 
 
-## Comments
+### Comments
+
+## With Aggregation
 
 
 # 2. Permissive Conflict
