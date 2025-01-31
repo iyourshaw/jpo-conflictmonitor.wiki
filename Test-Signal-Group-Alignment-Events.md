@@ -1,5 +1,7 @@
 # Signal Group Alignment Event
 
+Signal Group Alignment Events can be configured to enable aggregation using the `map.spat.message.assessment.aggregateSignalGroupAlignmentEvents` configuration setting, or the `ENABLE_AGGREGATE_SIGNAL_GROUP_ALIGNMENT_EVENTS` environment variable.  If aggregation is enabled, events will be delayed by up to the configured `aggregation.interval`, which is 60 seconds by default.
+
 # 1. Should produce events
 
 ## Inputs
@@ -11,7 +13,12 @@ At the same intersection
 [SignalGroupAlignment-unaligned.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/SignalGroupAlignment-unaligned.csv)
 
 ## Output Topic
-topic.CmSignalGroupAlignmentEvents
+
+If aggregation is enabled, events are output to:
+* `topic.CmSignalGroupAlignmentNotificationAggregation`
+
+If aggregation is disabled, events are output to:
+* `topic.CmSignalGroupAlignmentEvents`
 
 ## Expected Output
 Several Signal Group Alignment Events
