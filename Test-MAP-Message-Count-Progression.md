@@ -1,5 +1,7 @@
 # Integration Test for MAP Message Count Progression
 
+Note: MAP Message Count Progression Events can be configured to enable aggregation using the `map.message.count.progression.aggregateEvents` configuration setting, or the `ENABLE_AGGREGATE_MAP_MESSAGE_COUNT_PROGRESSION` environment variable.  If aggregation is enabled, events will be delayed by up to the configured `aggregation.interval`, which is 60 seconds by default.
+
 ## Inputs
 A series of processed MAP Messages. In the first half, the msgIssueRevision field increments exactly as it should each time, while the Revision field's changes are exercised. After 8 messages comes a 6-second pause, then the process repeats as it exercises msgIssueRevision changes while Revision increments according to specifications.
 1. A baseline MAP.
@@ -14,13 +16,20 @@ A series of processed MAP Messages. In the first half, the msgIssueRevision fiel
 ## Test Script
 [ProcessedMap_Revisions.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/ProcessedMap_Revisions.csv)
 
-## Output Kafka Topic
-topic.CmMapMessageCountProgressionEvents
+## Output Kafka Topics
+
+If aggregation is enabled, events are output to:
+* `topic.CmMapMessageCountProgressionEventAggregation`
+
+If aggregation is disabled, events are output to:
+* `topic.CmMapMessageCountProgressionEvents`
 
 ## Expected Output
+
 Four MapMessageCountProgressionEvents produced on the topic within 30 seconds; the first 2 are caused by inconsistencies with the Revision field while the second two are caused by inconsistencies with the MsgIssueRevision field.
 
 ## Actual Output
+
 ```
 Topic: topic.CmMapMessageCountProgressionEvents
 % Waiting for group rebalance

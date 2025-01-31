@@ -1,5 +1,7 @@
 # Integration Test for BSM Message Count Progression
 
+Note: BSM Message Count Progression Events can be configured to enable aggregation using the `bsm.message.count.progression.aggregateEvents` configuration setting, or the `ENABLE_AGGREGATE_BSM_MESSAGE_COUNT_PROGRESSION` environment variable.  If aggregation is enabled, events will be delayed by up to the configured `aggregation.interval`, which is 60 seconds by default.
+
 ## Inputs
 A series of BSM Messages:
 1. A baseline BSM.
@@ -14,8 +16,13 @@ A series of BSM Messages:
 ## Test Script
 [BSM_Revisions.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/BSM_Revisions.csv)
 
-## Output Kafka Topic
-topic.CmBsmMessageCountProgressionEvents
+## Output Kafka Topics
+
+If aggregation is enabled, events are output to:
+* `topic.CmBsmMessageCountProgressionEventAggregation`
+
+If aggregation is disabled, events are output to:
+* `topic.CmBsmMessageCountProgressionEvents`
 
 ## Expected Output
 Two BsmMessageCountProgressionEvent produced on the topic within 30 seconds.

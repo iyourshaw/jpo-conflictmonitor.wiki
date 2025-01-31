@@ -1,5 +1,7 @@
 # Event State Progression Events and Notifications
 
+Note: Event State Progression Events can be configured to enable aggregation using the `event.state.progression.aggregateEvents` configuration setting, or the `ENABLE_AGGREGATE_EVENT_STATE_PROGRESSION` environment variable.  If aggregation is enabled, events will be delayed by up to the configured `aggregation.interval`, which is 60 seconds by default.
+
 ## Inputs
 A few seconds of  ProcessedSpat data for an intersection that transitions from:
 
@@ -31,6 +33,14 @@ TODO: Link to the file
 ## Output Topics
 * topic.CmEventStateProgressionEvent
 * topic.CmEventStateProgressionNotification
+
+If aggregation is enabled, events and notifications are output to:
+* `topic.CmEventStateProgressionEventAggregation`
+* `topic.CmEventStateProgressionNotificationAggregation`
+
+If aggregation is disabled, events and notifications are output to:
+* `topic.CmEventStateProgressionEvent`
+* `topic.CmEventStateProgressionNotification`
 
 ## Expected Output
 ### Events

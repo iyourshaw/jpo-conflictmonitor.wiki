@@ -1,5 +1,7 @@
 # Integration Test for SPAT Message Count Progression
 
+Note: SPAT Message Count Progression Events can be configured to enable aggregation using the `spat.message.count.progression.aggregateEvents` configuration setting, or the `ENABLE_AGGREGATE_SPAT_MESSAGE_COUNT_PROGRESSION` environment variable.  If aggregation is enabled, events will be delayed by up to the configured `aggregation.interval`, which is 60 seconds by default.
+
 ## Inputs
 A series of processed SPAT Messages:
 1. A baseline SPAT.
@@ -15,8 +17,13 @@ A series of processed SPAT Messages:
 [ProcessedSpat_Revisions.csv](https://raw.githubusercontent.com/usdot-jpo-ode/jpo-conflictmonitor/develop/jpo-conflictmonitor/scripts/IntegrationTestScripts/ProcessedSpat_Revisions.csv)
 
 
-## Output Kafka Topic
-topic.CmSpatMessageCountProgressionEvents
+## Output Kafka Topics
+
+If aggregation is enabled, events are output to:
+* `topic.CmMapMessageCountProgressionEventAggregation`
+
+If aggregation is disabled, events are output to:
+* `topic.CmSpatMessageCountProgressionEvents`
 
 ## Expected Output
 Two SpatMessageCountProgressionEvents produced on the topic within 30 seconds.

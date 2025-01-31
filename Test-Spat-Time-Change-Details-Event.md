@@ -5,7 +5,7 @@ Note: SPAT Time Change Details Events can be configured to enable aggregation us
 ## Output Topics
 
 If aggregation is enabled, events are output to:
-* `topic.CmIntersectionReferenceAlignmentEventAggregation`
+* `topic.CmSpatTimeChangeDetailsEventAggregation`
 
 If aggregation is disabled, events are output to:
 * `topic.CmSpatTimeChangeDetailsEvent`
