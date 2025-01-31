@@ -14,7 +14,7 @@ At the same intersection
 topic.CmSignalGroupAlignmentEvents
 
 ## Expected Output
-Several Signal Group Alignement Events
+Several Signal Group Alignment Events
 
 ## Actual Output
 Several events similar to:
