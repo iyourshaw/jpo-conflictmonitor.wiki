@@ -31,19 +31,26 @@ Several alignment events.
 Several events similar to:
 ```
 Topic: topic.CmIntersectionReferenceAlignmentEvents
-Key: {"rsuId":"10.11.81.12","intersectionId":99999,"region":9}
-Offset: 8
-Timestamp: 1711495517118
-Value: 
+Key: 10.11.81.12
 {
-	"eventGeneratedAt":1711495517132,
-	"eventType":"IntersectionReferenceAlignment",
-	"intersectionID":99999,
-	"roadRegulatorID":9,
-	"source":"{\"rsuId\":\"10.11.81.12\",\"intersectionId\":99999,\"region\":9}",
-	"timestamp":1711495517115,
-	"spatRegulatorIntersectionIds":[{"roadRegulatorId":9,"intersectionId":99999}],
-	"mapRegulatorIntersectionIds":[{}]
+	"eventGeneratedAt": 1755659516711,
+	"eventType": "IntersectionReferenceAlignment",
+	"intersectionID": 99999,
+	"roadRegulatorID": 9,
+	"source": "10.11.81.12",
+	"timestamp": 1755659516133,
+	"spatRegulatorIntersectionIds": [
+		{
+			"roadRegulatorId": 9,
+			"intersectionId": 99999
+		}
+	],
+	"mapRegulatorIntersectionIds": [
+		{
+			"roadRegulatorId": 1,
+			"intersectionId": 12109
+		}
+	]
 }
 ```
 
@@ -51,8 +58,6 @@ Value:
 TODO
 
 ## Comments
-- MAP regulator ID and intersection ID are missing
-
 
 
 # 2. Should not produce Alignment Event
@@ -73,27 +78,9 @@ Intersection ID = 12109, road regulator ID = 1 for both
 No events.
 
 ### Actual Output
-One event like:
-```
-Topic: topic.CmIntersectionReferenceAlignmentEvents
-Key: {"rsuId":"10.11.81.12","intersectionId":12109,"region":1}
-Offset: 0
-Timestamp: 1711494895607
-Value: 
-{
-	"eventGeneratedAt":1711494896927,
-	"eventType":"IntersectionReferenceAlignment",
-	"intersectionID":12109,
-	"roadRegulatorID":1,
-	"source":"{\"rsuId\":\"10.11.81.12\",\"intersectionId\":12109,\"region\":1}",
-	"timestamp":1711494895600,
-	"spatRegulatorIntersectionIds":[{"roadRegulatorId":1,"intersectionId":12109}],
-	"mapRegulatorIntersectionIds":[{}]
-}
-```
+No events.
 
 ### Comments
-Unexpected event.  MAP intersection ID and road regulator ID missing.
 
 ## With Aggregation
 TODO
