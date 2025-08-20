@@ -32,24 +32,28 @@ Several events similar to:
 
 Topic: topic.CmSignalGroupAlignmentEvents
 Key: {"rsuId":"10.11.81.12","intersectionId":12109,"region":-1}
-Offset: 152
-Timestamp: 1711511009489
 Value: 
 {
-	"eventGeneratedAt":1711511009596,
-	"eventType":"SignalGroupAlignment",
-	"intersectionID":12109,
-	"roadRegulatorID":0,
-	"source":"{\"rsuId\":\"10.11.81.12\",\"intersectionId\":12109,\"region\":-1}",
-	"timestamp":1711511009482,
-	"spatSignalGroupIds":[3,5,7],
-	"mapSignalGroupIds":[null,2,4,6]
+	"eventGeneratedAt": 1755660420142,
+	"eventType": "SignalGroupAlignment",
+	"intersectionID": 12109,
+	"roadRegulatorID": -1,
+	"source": "10.11.81.12",
+	"timestamp": 1755660420337,
+	"spatSignalGroupIds": [
+		3,
+		5,
+		7
+	],
+	"mapSignalGroupIds": [
+		2,
+		4,
+		6
+	]
 }
 ```
 
 ### Comments
-- Road Regulator ID property should be -1
-- mapSignalGroupIds has extra "null" in array
 
 ## With Aggregation
 TODO
@@ -67,31 +71,13 @@ At Same Intersection, with matching signal groups 2, 4, 6:
 ## With or Without Aggregation
 
 ### Expected Output
-No Event
+No events
 
 ### Actual Output
-```
-Topic: topic.CmSignalGroupAlignmentEvents
-Key: {"rsuId":"10.11.81.12","intersectionId":12109,"region":-1}
-Offset: 182
-Timestamp: 1711511450554
-Value: 
-{
-	"eventGeneratedAt":1711511450678,
-	"eventType":"SignalGroupAlignment",
-	"intersectionID":12109,
-	"roadRegulatorID":0,
-	"source":"{\"rsuId\":\"10.11.81.12\",\"intersectionId\":12109,\"region\":-1}",
-	"timestamp":1711511450538,
-	"spatSignalGroupIds":[2,4,6],
-	"mapSignalGroupIds":[null,2,4,6]
-}
-```
+No events
 
 ### Comments
-- Unexpected events
-- Map signal group IDs array has extraneous null
-- Road Regulator ID property should be -1
+
 
 
 
