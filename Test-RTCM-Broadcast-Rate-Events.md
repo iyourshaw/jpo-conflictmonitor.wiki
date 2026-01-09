@@ -22,7 +22,7 @@ A series of RTCMs that runs for about 30 seconds containing message types 1004, 
 
 ## Test Script
 
-[RTCM-BroadcastRate.csv]()
+[RTCM-BroadcastRate.csv](https://raw.githubusercontent.com/neaeraconsulting/jpo-conflictmonitor/refs/heads/rtcm-events/jpo-conflictmonitor/scripts/IntegrationTestScripts/RTCM-BroadcastRate.csv)
 
 ## Expected Output
 
@@ -80,7 +80,7 @@ A series of RTCMs that include MSM4 message types (1074) sent at a rate slower t
 
 ## Test Script
 
-[RTCM-BroadcastRate-MSM.csv]()
+[RTCM-BroadcastRate-MSM.csv](https://raw.githubusercontent.com/neaeraconsulting/jpo-conflictmonitor/refs/heads/rtcm-events/jpo-conflictmonitor/scripts/IntegrationTestScripts/RTCM-BroadcastRate-msm.csv)
 
 ## Expected Output
 

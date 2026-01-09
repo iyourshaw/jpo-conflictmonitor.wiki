@@ -18,7 +18,7 @@ The GeoJSON Converter produces ProcessedRtcm messages on `topic.ProcessedRtcm` i
 Ten RTCM messages with the `DF_FullPositionVector.utcTime` timestamp field that is required by CTI-4501 missing.
 
 ## Test Script
-[Script: RTCM-MinData-invalid.csv]()
+[Script: RTCM-MinData-invalid.csv](https://raw.githubusercontent.com/neaeraconsulting/jpo-conflictmonitor/refs/heads/rtcm-events/jpo-conflictmonitor/scripts/IntegrationTestScripts/RTCM-MinData-invalid.csv)
 
 ## Without Aggregation
 
@@ -132,7 +132,7 @@ TODO
 Two RTCM messages with no missing elements.
 
 ## Test Script
-[Script: RTCM-MinData-valid.csv]()
+[Script: RTCM-MinData-valid.csv](https://raw.githubusercontent.com/neaeraconsulting/jpo-conflictmonitor/refs/heads/rtcm-events/jpo-conflictmonitor/scripts/IntegrationTestScripts/RTCM-MinData-valid.csv)
 
 ## With or Without Aggregation
 
@@ -140,7 +140,7 @@ Two RTCM messages with no missing elements.
 No events on `topic.CmRtcmMinimumDataEvents` or `topic.CmRtcmMinimumDataEventAggregation`, and 2 ProcessedRtcms indicating no validation issues.
 
 ### Actual Output
-No messages on the event topics as expected, but 2 messages on `topic.ProcessedRtsm` similar to:
+As expected, no messages on the event topics, but 2 `ProcessedRtcm` messages on `topic.ProcessedRtsm` similar to:
 
 ```json
 {

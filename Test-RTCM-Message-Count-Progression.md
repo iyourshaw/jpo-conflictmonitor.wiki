@@ -25,7 +25,7 @@ Three RTCM Messages:
 
 ## Test Script
 
-[RTCM-MessageCountProgression-invalid.csv]()
+[RTCM-MessageCountProgression-invalid.csv](https://raw.githubusercontent.com/neaeraconsulting/jpo-conflictmonitor/refs/heads/rtcm-events/jpo-conflictmonitor/scripts/IntegrationTestScripts/RTCM-MessageCountProgression-invalid.csv)
 
 ## Expected Output
 
@@ -88,7 +88,7 @@ Two RTCM messages with different message counts, and differing contents.
 
 ## Test Script
 
-[RTCM-MessageCountProgression-valid.csv]()
+[RTCM-MessageCountProgression-valid.csv](https://raw.githubusercontent.com/neaeraconsulting/jpo-conflictmonitor/refs/heads/rtcm-events/jpo-conflictmonitor/scripts/IntegrationTestScripts/RTCM-MessageCountProgression-valid.csv)
 
 ## Expected Output
 
