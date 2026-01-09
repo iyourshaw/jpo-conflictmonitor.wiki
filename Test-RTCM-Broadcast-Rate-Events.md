@@ -22,7 +22,7 @@ A series of RTCMs that runs for about 30 seconds containing message types 1004, 
 
 ## Test Script
 
-[RTCM-BroadcastRate-1004.csv]()
+[RTCM-BroadcastRate.csv]()
 
 ## Expected Output
 
